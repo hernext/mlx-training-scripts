@@ -23,3 +23,8 @@ you probably also need numpy, tqdm, scikit-learn... idk just install stuff as it
 - train_classifier.py has my local paths hardcoded (looking at you `/home/maulana/data/products/`)
 - the bert script takes like 6 hours on my machine, adjust batch size accordingly
 - lr_finder saved me so much time tuning learning rates
+
+## disclaimer
+
+these are my personal scripts, use at your own risk. some of them are half-broken.
+
